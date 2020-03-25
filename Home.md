@@ -9,5 +9,7 @@ Welcome to the apigw-client wiki!
 | eidas-session| Identifier used to retrieve session on response from eIDAS IdP | eidas-idp-ms |eidas-idp-ms| String | - |- |
 | derivation| Type of derivation requested | apigw-client |derivation| String | - |Null, UUID|
 | PDS      | Type of Personal Data Store | apigw-client, request-manager | perseal | String | - |Null ,localMobile, remoteMobile, Browser, googleDrive, oneDrive |
+| linking| Type of linking requested| apigw-client |link-service| String | - | Manual, Automatic|
+| lnkReqID| linking Id used to query link request status| link-service |dashboard| String | - | - |
 | spRequestEP | The SPms end point that the SP has sent request to | SPms |request-manager| String | - | Null, Authentication, PDS, uportSSIwallet |
 | ssiWallet| The wallet type requested | SPms, apigw-client |request-manager, vc-issuer| String | - | Null, uPort |
