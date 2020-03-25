@@ -2,8 +2,8 @@ Welcome to the apigw-client wiki!
 
 
 
-| Variable | Description | Set by | Used by | Format | structure | Possible values |
-| -------- |:-----------:| ------:|:-------:| ------:|:---------:| ----------------|
+| Variable | Description | Set by   | Used by | Format | structure | Possible values |
+| -------- |:-----------:|:---------|:--------| :-----:|:---------:| ----------------|
 | authenticationSet | Stores the authenticated identity (eIDAS or eduGAIN)  | edugain-idp, eidas-idp-ms | derivation| String | attributeSet | - |
 | ClientCallbackAddr | URL callback address to module that sent the front-channel API | dashboard, request-manager ms |edugain-idp, eidas-idp-ms, perseal, vc-issuer, link-service, derivation| String | URL|- || edugain-session| Identifier used to retrieve session on response from eduGAIN IdP | edugain-idp |edugain-idp| String | - |- |
 | eidas-session| Identifier used to retrieve session on response from eIDAS IdP | eidas-idp-ms |eidas-idp-ms| String | - |- |
